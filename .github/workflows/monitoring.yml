@@ -54,10 +54,10 @@ jobs:
     if: github.event.schedule == '0 */6 * * *' || github.event_name == 'workflow_dispatch'
     steps:
       - name: 📥 Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: 🟢 Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '18'
 
@@ -65,7 +65,7 @@ jobs:
         run: npm ci
 
       - name: 🏁 Run Lighthouse CI
-        uses: treosh/lighthouse-ci-action@v10
+        uses: treosh/lighthouse-ci-action@v13
         with:
           uploadArtifacts: true
           temporaryPublicStorage: true
@@ -89,10 +89,10 @@ jobs:
     if: github.event.schedule == '0 */6 * * *' || github.event_name == 'workflow_dispatch'
     steps:
       - name: 📥 Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: 🟢 Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '18'
 
@@ -146,7 +146,7 @@ jobs:
             Dashboard: ${{ env.APP_URL }}
 
       - name: 📊 Create Issue
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         with:
           script: |
             github.rest.issues.create({
