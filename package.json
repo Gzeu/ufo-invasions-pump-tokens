@@ -50,7 +50,7 @@
     "zustand": "^4.4.0"
   },
   "devDependencies": {
-    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-ethers": "^4.2.3",
     "@nomicfoundation/hardhat-toolbox": "^5.0.0",
     "@playwright/test": "^1.48.2",
     "@testing-library/jest-dom": "^6.4.2",
