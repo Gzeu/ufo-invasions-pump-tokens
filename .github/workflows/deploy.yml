@@ -24,7 +24,7 @@ jobs:
           cache: 'npm'
 
       - name: 🔧 Install Dependencies
-        run: npm ci
+        run: npm install
 
       - name: 🛡️ Security Audit
         run: npm audit --audit-level high
@@ -63,7 +63,7 @@ jobs:
           cache: 'npm'
 
       - name: 🔧 Install Dependencies
-        run: npm ci
+        run: npm install
 
       - name: 🌐 Deploy to BSC Testnet
         run: |
@@ -126,7 +126,7 @@ jobs:
           cache: 'npm'
 
       - name: 🔧 Install Dependencies
-        run: npm ci
+        run: npm install
 
       - name: ⛽ Generate Gas Report
         run: |
@@ -152,7 +152,7 @@ jobs:
           cache: 'npm'
 
       - name: 🔧 Install Dependencies
-        run: npm ci
+        run: npm install
 
       - name: 🌟 Deploy to BSC Mainnet
         run: |
